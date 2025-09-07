@@ -1,0 +1,46 @@
+{
+  "name": "excavator-payload-management",
+  "version": "1.0.0",
+  "description": "Dashboard monitoring payload fleet excavator dengan OCR dan export Excel",
+  "main": "excavator_payload_system.js",
+  "scripts": {
+    "start": "node excavator_payload_system.js",
+    "dev": "nodemon excavator_payload_system.js",
+    "install-deps": "npm install",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "excavator",
+    "payload",
+    "monitoring",
+    "dashboard",
+    "ocr",
+    "excel",
+    "fleet-management"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1",
+    "xlsx": "^0.18.5",
+    "fs-extra": "^11.1.1",
+    "open": "^8.4.2",
+    "tesseract.js": "^4.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/excavator-payload-management.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/excavator-payload-management/issues"
+  },
+  "homepage": "http://localhost:3000"
+}
